@@ -14,13 +14,15 @@
 
 ## 홈페이지 생성 확인
 1. http://GitHubID.github.io 에 접속해본다.
-1. 접속이 안 되면 우측 상단의 Setting을 누른 후
+1. 접속이 안 되면http://GitHubID.github.io/index.html 에 접속해본다. 잠시 기다리면 해결되고 http://GitHubID.github.io 로도 접속가능해진다.
+1. 그래도 접속이 안 되면 우측 상단의 Setting을 누른 후
 ![](https://github.com/gehoon/public/blob/master/04_page_setting.jpg)
 1. 가장 아래로 스크롤 하여 GitHub Page 생성이 잘 되었는지 확인한다.
 ![](https://github.com/gehoon/public/blob/master/05_github_page.jpg)
+1. 에러메세지에 따라 해결해준다.
 
 ## 홈페이지 정보 수정
-1. 문제가 없다면 파일리스트 화면으로 가서 _config.yml 파일을 찾는다.
+1. 홈페이지 생성이 되었다면 파일리스트 화면으로 가서 _config.yml 파일을 찾는다.
 ![](https://github.com/gehoon/public/blob/master/06_file_list.jpg)
 1. _config.yml 파일을 수정한다.
 ![](https://github.com/gehoon/public/blob/master/07_config_editing.jpg)
