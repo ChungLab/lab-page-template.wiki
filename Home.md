@@ -1,7 +1,7 @@
 # lab-page-template 을 이용해서 GitHub에 Lab Home Page 만들기!
 
 ## GitHub 가입
-1. GitHub.com 페이지 좌상단의 Sign-up 을 눌러 회원가입을 한다.
+1. [GitHub.com](https://github.com/) 페이지 좌상단의 Sign-up 을 눌러 회원가입을 한다.
 1. 무료 등급 회원도 충분함
 ![](https://github.com/gehoon/public/blob/master/01_GitHub.jpg)
 
