@@ -2,6 +2,9 @@
 
 ## GitHub 가입
 1. [GitHub.com](https://github.com/) 페이지 좌상단의 Sign-up 을 눌러 회원가입을 한다.
+1. 추후 홈페이지 주소는 GitHubIO.github.io 형식으로 되니 ID 선택에 참고할 것
+   * 개인 계정을 만든 후 나중에 연구실 계정을 따로 만들어 관리하는 것도 가능
+   * 어쨋거나 GitHub계정 ID가 홈페이지 주소로 쓰임
 1. 무료 등급 회원도 충분함
 ![](https://github.com/gehoon/public/blob/master/01_GitHub.jpg)
 
