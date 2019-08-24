@@ -43,12 +43,4 @@
 ![](https://github.com/gehoon/public/blob/master/08_first_commit.jpg)
 
 ## 연구실 정보 수정
-1. 연구실의 정보는 _data 폴더에 저장한다.
-   * info.yml: 간단한 소개, 주소, 연락처 등 일반적인 정보
-   * funding.csv: 연구과제 정보
-   * members.yml: 연구실 멤버 정보
-   * research.yml: 연구실에서 추구하는 연구 소개
-   * projects.yml: 진행중인 프로젝트 
-   * publications.csv: 연구성과 정리
-   * notice.yml: 여기에 있는 내용이 메인 페이지의 공지사항으로 노출된다.
-1. csv 파일의 경우 입력할 양이 많으면 excel에서 작업 후 '콤마로 분리된 파일(csv)' 로 저장하여 업로드 해도 된다.
+[여기를 참고](https://github.com/ChungLab/lab-page-template/wiki/연구실-정보-입력하기)
