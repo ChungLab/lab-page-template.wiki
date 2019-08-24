@@ -17,6 +17,7 @@
 
 ## 파일 수정
 1. 다운받은 파일을 수정할 차례다. Text Editor로 [Atom](https://atom.io/) 을 추천하지만, Windows나 macOS에 기본으로 깔린 text editor로도 충분히 가능하다.
+1. 수정해야 할 파일 내용은 [여기를 참고](https://github.com/ChungLab/lab-page-template/wiki/연구실-정보-입력하기)
 1. 파일을 수정 후 저장하면 GitHub Desktop 에 수정된 파일 목록이 보인다. 서버로 업로드(Commit)할 파일을 체크한다.
 1. 수정한 내용을 간단히 Summary(required) 칸에 요약하고 Commit 버튼을 누른다.
 1. 상단의 Push origin 버튼을 눌러 서버로 보낸다.
