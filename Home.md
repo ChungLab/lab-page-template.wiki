@@ -22,7 +22,10 @@
 1. 에러메세지에 따라 해결해준다.
 
 ## 홈페이지 정보 수정
-1. 홈페이지 생성이 되었다면 파일리스트 화면으로 가서 _config.yml 파일을 찾는다.
+1. template 파일의 내용을 수정해야 하는데, template 파일을 사용하는 PC로 다운받아 수정 후 업로드 하는 방법이 있고, GitHub 서버에서 직접 수정하는 방법이 있다.
+   * 다운받아 작업하는 것을 선호하면 [GitHub-Desktop](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Desktop)페이지를 참고한다.
+   * GitHub 서버에서 직접 수정한다면 아래 내용을 수행한다.
+1. GitHubID.github.io repository의 파일리스트 화면으로 가서 _config.yml 파일을 찾는다.
 ![](https://github.com/gehoon/public/blob/master/06_file_list.jpg)
 1. _config.yml 파일을 수정한다.
 ![](https://github.com/gehoon/public/blob/master/07_config_editing.jpg)
