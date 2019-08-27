@@ -29,6 +29,8 @@
 1. 가장 아래로 스크롤 하여 GitHub Page 생성이 잘 되었는지 확인한다.
 ![](https://github.com/gehoon/public/blob/master/05_github_page.jpg)
 1. 에러메세지에 따라 해결해준다.
+1. 혹시 계정이 무료 계정인데 repository가 private으로 설정되어 있다면 Make this repository public을 눌러준다. ([GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) 계정이라면 관계 없음.
+   * Make this repository public 후 홈페이지 내용을 수정 해야 홈페이지가 전체 공개로 전환된다 (GitHub.com의 오류)
 
 ## 홈페이지 정보 수정
 1. template 파일의 내용을 수정해야 하는데, template 파일을 사용하는 PC로 다운받아 수정 후 업로드 하는 방법이 있고, GitHub 서버에서 직접 수정하는 방법이 있다.
