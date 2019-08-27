@@ -12,7 +12,7 @@
 1. https://github.com/ChungLab/lab-page-template 에 가서 초록색 "Use this template"를 누른다.
 ![](https://github.com/gehoon/public/blob/master/02_template_files.jpg)
 1. Repository name이 중요하다. GitHubID.github.io 이렇게 입력한다 (만약 GitHub ID가 aaaa 라면 aaaa.github.io)
-1. 나머지는 중요하지 않다.
+1. Public / Private 둘 중에 일단 Public을 선택한다 (추후 변경 가능)
 ![](https://github.com/gehoon/public/blob/master/03_page_creation.jpg)
 
 ## 홈페이지 생성 확인
