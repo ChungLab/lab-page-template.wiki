@@ -10,24 +10,24 @@
 
 ## Template 복사
 1. https://github.com/ChungLab/lab-page-template 에 가서 초록색 "Use this template"를 누른다.
-![](https://github.com/gehoon/public/blob/master/02_template_files.jpg)
+![](https://github.com/gehoon/public/blob/master/02_template_files.png)
 1. Repository name이 중요하다. GitHubID.github.io 이렇게 입력한다 (만약 GitHub ID가 aaaa 라면 aaaa.github.io)
 1. Public / Private 둘 중에 일단 Public을 선택한다 (추후 변경 가능)
-![](https://github.com/gehoon/public/blob/master/03_page_creation.jpg)
+![](https://github.com/gehoon/public/blob/master/03_page_creation.png)
    * 무료 계정으로 홈페이지를 운영하려면 꼭 public repository 이어야 한다.
    * Public repository는 repository 안에 있는 모든 파일이 전체 공개로 설정된다.
    * 무료 계정으로 만든 private repository 로는 홈페이지를 운영할 수 없다.
    * Private repository는 지정된 사용자만 repository 안을 볼 수 있다. 
    * 홈페이지는 어차피 전체 공개를 목적으로 만들기 때문에 public/private 이 큰 의미가 없다. 
-   * 그럼에도 불구하고 repository 를 private으로 유지하면서 홈페이지도 서비스 되기를 원하면 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) (학교 관계자에게 무료로 제공하는 유료 계정)으로 [전환](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount)한다. ([방법](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount))
+   * 그럼에도 불구하고 repository 를 private으로 유지하면서 홈페이지도 서비스 되기를 원하면 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) (학교 관계자에게 무료로 제공하는 유료 계정)으로 [전환](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount)한다. ([방법](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount)) 
 
 ## 홈페이지 생성 확인
 1. http://GitHubID.github.io 에 접속해본다.
 1. 접속이 안 되면http://GitHubID.github.io/index.html 에 접속해본다. 잠시 기다리면 해결되고 http://GitHubID.github.io 로도 접속가능해진다.
-1. 그래도 접속이 안 되면 우측 상단의 Setting을 누른 후
-![](https://github.com/gehoon/public/blob/master/04_page_setting.jpg)
-1. 가장 아래로 스크롤 하여 GitHub Page 생성이 잘 되었는지 확인한다.
-![](https://github.com/gehoon/public/blob/master/05_github_page.jpg)
+1. 그래도 접속이 안 되면 우측 상단의 Setting을 누른 후 repository 이름이 "방금만든GitHubID.github.io" 인지 확인 후 아니면 수정한다. 
+![](https://github.com/gehoon/public/blob/master/04_page_setting.png)
+1. 가장 아래로 스크롤 Danger Zone 바로 윗 부분 GitHub Page 섹션에서 이 잘 되었는지 확인한다.
+![](https://github.com/gehoon/public/blob/master/05_github_page.png)
 1. 에러메세지에 따라 해결해준다.
 1. 혹시 계정이 무료 계정인데 repository가 private으로 설정되어 있다면 Make this repository public을 눌러준다. ([GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) 계정이라면 관계 없음.
    * Make this repository public 후 홈페이지 내용을 수정 해야 홈페이지가 전체 공개로 전환된다 (GitHub.com의 오류)
