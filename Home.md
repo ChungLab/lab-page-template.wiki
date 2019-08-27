@@ -26,11 +26,13 @@
 1. 접속이 안 되면http://GitHubID.github.io/index.html 에 접속해본다. 잠시 기다리면 해결되고 http://GitHubID.github.io 로도 접속가능해진다.
 1. 그래도 접속이 안 되면 우측 상단의 Setting을 누른 후 repository 이름이 "방금만든GitHubID.github.io" 인지 확인 후 아니면 수정한다. 
 ![](https://github.com/gehoon/public/blob/master/04_page_setting.png)
-1. 가장 아래로 스크롤 Danger Zone 바로 윗 부분 GitHub Page 섹션에서 이 잘 되었는지 확인한다.
+1. 가장 아래로 스크롤 하여 Danger Zone 바로 윗 부분 GitHub Page 섹션에서 Your site is published at https://GitHubID.github.io/ 라는 메세지가 있는지 확인한다.
 ![](https://github.com/gehoon/public/blob/master/05_github_page.png)
-1. 에러메세지에 따라 해결해준다.
+   * 혹시 GitHub Pages is currently disabled. 라고 하면 Source를 None 에서 master branch 로 변경한다.
+   * 그 외 에러메세지에 따라 해결해준다.
 1. 혹시 계정이 무료 계정인데 repository가 private으로 설정되어 있다면 Make this repository public을 눌러준다. ([GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) 계정이라면 관계 없음.
    * Make this repository public 후 홈페이지 내용을 수정 해야 홈페이지가 전체 공개로 전환된다 (GitHub.com의 오류)
+   * 만약 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) 계정을 사용 중이라면 Make this repository private을 눌러서 private repository로 만들 수 있다.
 
 ## 홈페이지 정보 수정
 1. template 파일의 내용을 수정해야 하는데, template 파일을 사용하는 PC로 다운받아 수정 후 업로드 하는 방법이 있고, GitHub 서버에서 직접 수정하는 방법이 있다.
