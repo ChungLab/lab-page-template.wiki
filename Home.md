@@ -14,6 +14,12 @@
 1. Repository name이 중요하다. GitHubID.github.io 이렇게 입력한다 (만약 GitHub ID가 aaaa 라면 aaaa.github.io)
 1. Public / Private 둘 중에 일단 Public을 선택한다 (추후 변경 가능)
 ![](https://github.com/gehoon/public/blob/master/03_page_creation.jpg)
+   * 무료 계정으로 홈페이지를 운영하려면 꼭 public repository 이어야 한다.
+   * Public repository는 repository 안에 있는 모든 파일이 전체 공개로 설정된다.
+   * 무료 계정으로 만든 private repository 로는 홈페이지를 운영할 수 없다.
+   * Private repository는 지정된 사용자만 repository 안을 볼 수 있다. 
+   * 홈페이지는 어차피 전체 공개를 목적으로 만들기 때문에 public/private 이 큰 의미가 없다. 
+   * 그럼에도 불구하고 repository 를 private으로 유지하면서 홈페이지도 서비스 되기를 원하면 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) (학교 관계자에게 무료로 제공하는 유료 계정)을 이용한다.
 
 ## 홈페이지 생성 확인
 1. http://GitHubID.github.io 에 접속해본다.
