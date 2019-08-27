@@ -19,7 +19,7 @@
    * 무료 계정으로 만든 private repository 로는 홈페이지를 운영할 수 없다.
    * Private repository는 지정된 사용자만 repository 안을 볼 수 있다. 
    * 홈페이지는 어차피 전체 공개를 목적으로 만들기 때문에 public/private 이 큰 의미가 없다. 
-   * 그럼에도 불구하고 repository 를 private으로 유지하면서 홈페이지도 서비스 되기를 원하면 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) (학교 관계자에게 무료로 제공하는 유료 계정)으로 전환한다.
+   * 그럼에도 불구하고 repository 를 private으로 유지하면서 홈페이지도 서비스 되기를 원하면 [GitHub Education](https://github.com/ChungLab/lab-page-template/wiki/GitHub-Education) (학교 관계자에게 무료로 제공하는 유료 계정)으로 [전환](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount)한다. ([방법](https://help.github.com/en/articles/applying-for-an-educator-or-researcher-discount))
 
 ## 홈페이지 생성 확인
 1. http://GitHubID.github.io 에 접속해본다.
