@@ -1,5 +1,16 @@
 # lab-page-template 을 이용해서 GitHub에 Lab Home Page 만들기!
 
+https://GitHub.com 은 문서의 버전 관리용 Git 서버지만, 간단한 무료 웹호스팅 기능(https://pages.github.com/) 이 있고, 많은 연구실이 이를 이용하여 홈페이지를 운영한다.
+* 1분 검색으로 찾은 연구실 홈페이지
+  * https://fraser-lab.github.io
+  * https://schlosslab.github.io
+  * https://iqbal-lab.github.io
+  * https://cmustrudel.github.io/
+  * https://saramostafavi.github.io
+
+GitHub Pages를 이용하여 운영하는 홈페이지는 GitHubID.github.io 형태의 주소에서 운영되는데, 추후 domain을 구입/취득하여 교체할 수 있다.
+  * 예: https://fraser-lab.github.io ---포워딩---> https://fraserlab.com
+
 ## GitHub 가입
 1. [GitHub.com](https://github.com/) 페이지 좌상단의 Sign-up 을 눌러 회원가입을 한다.
 1. 추후 홈페이지 주소는 GitHubIO.github.io 형식으로 되니 ID 선택에 참고할 것
