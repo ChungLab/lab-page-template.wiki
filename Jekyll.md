@@ -15,6 +15,6 @@
    1. `gem -v`
 1. Jekyll 설치
 
-   `gem install jekyll`
+   `gem install jekyll jekyll-seo-tag jekyll-paginate`
 
    `jekyll -v`
